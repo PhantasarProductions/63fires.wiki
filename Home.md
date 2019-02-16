@@ -1,1 +1,4 @@
-Welcome to the 63fires wiki!
+# COMING SOON
+
+
+# MANUAL TO SIXTY-THREE FIRES OF LUNG!
